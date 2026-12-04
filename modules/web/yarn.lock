@@ -12086,7 +12086,7 @@ __metadata:
     lint-staged: "npm:17.6.3"
     lodash-es: "npm:4.18.1"
     material-design-icons: "npm:3.0.1"
-    minimatch: "npm:11.0.9"
+    minimatch: "npm:11.0.10"
     minimist: "npm:1.2.8"
     ng-extract-i18n-merge: "npm:3.5.0"
     ngx-cookie-service: "npm:22.2.0"
@@ -12766,6 +12766,16 @@ __metadata:
   version: 5.0.1
   resolution: "mimic-function@npm:5.0.1"
   checksum: 10c0/f3d9464dd1816ecf6bdf2aec6ba32c0728022039d992f178237d8e289b48764fee4131319e72eedd4f7f094e22ded0af836c3187a7edc4595d28dd74368fd81d
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:11.0.10":
+  version: 11.0.10
+  resolution: "minimatch@npm:11.0.10"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
   languageName: node
   linkType: hard
 
