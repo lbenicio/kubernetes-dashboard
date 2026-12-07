@@ -456,10 +456,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/language-service@npm:22.3.0":
-  version: 22.3.0
-  resolution: "@angular/language-service@npm:22.3.0"
-  checksum: 10c0/bd40f82316e93231448ecb808875aeed9d14f0c9b60716c06d1ed81ed2d9d2800dd6df21d3d066ceb8b5d44a3e9b5654c7eea9e8da071d43dc0dbca2caa9ea4c
+"@angular/language-service@npm:22.3.2":
+  version: 22.3.2
+  resolution: "@angular/language-service@npm:22.3.2"
+  checksum: 10c0/e39a915314a041c7a611cc5c398657e9c5075884b372a62fc30dfab17092f5fba0d32a071774bb52d3dbf5d16d1b8edc5f30d806aa2d762b8d0989a2b3f9a746
   languageName: node
   linkType: hard
 
@@ -12114,7 +12114,7 @@ __metadata:
     "@angular/compiler-cli": "npm:22.2.6"
     "@angular/core": "npm:22.3.2"
     "@angular/forms": "npm:22.3.0"
-    "@angular/language-service": "npm:22.3.0"
+    "@angular/language-service": "npm:22.3.2"
     "@angular/localize": "npm:22.3.2"
     "@angular/material": "npm:22.3.0"
     "@angular/platform-browser": "npm:22.3.0"
