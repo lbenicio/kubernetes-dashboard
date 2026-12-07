@@ -463,21 +463,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/localize@npm:22.3.0":
-  version: 22.3.0
-  resolution: "@angular/localize@npm:22.3.0"
+"@angular/localize@npm:22.3.2":
+  version: 22.3.2
+  resolution: "@angular/localize@npm:22.3.2"
   dependencies:
     "@babel/core": "npm:8.1.0"
     tinyglobby: "npm:^0.2.12"
     yargs: "npm:^18.0.0"
   peerDependencies:
-    "@angular/compiler": 22.3.0
-    "@angular/compiler-cli": 22.3.0
+    "@angular/compiler": 22.3.2
+    "@angular/compiler-cli": 22.3.2
   bin:
     localize-extract: tools/bundles/src/extract/cli.js
     localize-migrate: tools/bundles/src/migrate/cli.js
     localize-translate: tools/bundles/src/translate/cli.js
-  checksum: 10c0/5ee1824e289f0a46f686763b5e5fd6f191a77a28429d5db1c575c028a66f70ee9b3927969694ee618b74dd047a1991f131aa3a54a1f74f8df3697109a412cc70
+  checksum: 10c0/73dd2b721ecb95dfeb6bec4e8d22fcec8f9307e914a56e6b0feaf47d61f735b2e3f5d31f11ce27f0e34860be4fbb34973a9dd8398ada42a0001454bfe235b1d1
   languageName: node
   linkType: hard
 
@@ -12029,7 +12029,7 @@ __metadata:
     "@angular/core": "npm:22.3.0"
     "@angular/forms": "npm:22.3.0"
     "@angular/language-service": "npm:22.3.0"
-    "@angular/localize": "npm:22.3.0"
+    "@angular/localize": "npm:22.3.2"
     "@angular/material": "npm:22.3.0"
     "@angular/platform-browser": "npm:22.3.0"
     "@angular/platform-browser-dynamic": "npm:22.3.0"
