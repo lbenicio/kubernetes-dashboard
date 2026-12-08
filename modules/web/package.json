@@ -56,7 +56,7 @@
     "@angular/material": "22.3.2",
     "@angular/platform-browser": "22.3.2",
     "@angular/platform-browser-dynamic": "22.3.2",
-    "@angular/router": "22.3.0",
+    "@angular/router": "22.3.2",
     "@ngbracket/ngx-layout": "22.0.2",
     "@swimlane/ngx-charts": "25.0.4",
     "@xterm/addon-fit": "0.11.0",
