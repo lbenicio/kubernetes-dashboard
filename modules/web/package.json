@@ -65,7 +65,7 @@
     "d3-shape": "3.2.1",
     "d3-time-format": "4.1.1",
     "js-base64": "3.9.8",
-    "js-yaml": "5.5.0",
+    "js-yaml": "5.5.1",
     "jwt-decode": "4.0.0",
     "material-design-icons": "3.0.1",
     "ngx-cookie-service": "22.2.0",
