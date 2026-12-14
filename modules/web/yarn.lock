@@ -440,19 +440,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/forms@npm:22.3.2":
-  version: 22.3.2
-  resolution: "@angular/forms@npm:22.3.2"
+"@angular/forms@npm:22.3.3":
+  version: 22.3.3
+  resolution: "@angular/forms@npm:22.3.3"
   dependencies:
     "@standard-schema/spec": "npm:^1.0.0"
     tslib: "npm:^2.3.0"
     zod: "npm:^4.0.10"
   peerDependencies:
-    "@angular/common": 22.3.2
-    "@angular/core": 22.3.2
-    "@angular/platform-browser": 22.3.2
+    "@angular/common": 22.3.3
+    "@angular/core": 22.3.3
+    "@angular/platform-browser": 22.3.3
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10c0/66d71a7bcb89af0240d37d46ed4af967c565e7e923099ba3ffa600e0fc163263a0970826c2711022abdc87bfc0a585da8bbb2b28122013b46a09276d4a938cfb
+  checksum: 10c0/dfcd43a550668cf374d523e25e1a379d6d627028a6d7178ea966e27cb880ba30c303d5907c62b6c2dd0327abbb8feaf70bcede409eab57db6f0fe95f178036da
   languageName: node
   linkType: hard
 
@@ -12909,7 +12909,7 @@ __metadata:
     "@angular/compiler": "npm:22.2.6"
     "@angular/compiler-cli": "npm:22.2.6"
     "@angular/core": "npm:22.3.2"
-    "@angular/forms": "npm:22.3.2"
+    "@angular/forms": "npm:22.3.3"
     "@angular/language-service": "npm:22.3.2"
     "@angular/localize": "npm:22.3.2"
     "@angular/material": "npm:22.3.2"
