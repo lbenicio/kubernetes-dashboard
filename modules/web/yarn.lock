@@ -235,14 +235,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/animations@npm:22.3.2":
-  version: 22.3.2
-  resolution: "@angular/animations@npm:22.3.2"
+"@angular/animations@npm:22.3.3":
+  version: 22.3.3
+  resolution: "@angular/animations@npm:22.3.3"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/core": 22.3.2
-  checksum: 10c0/b5b807377b2486b40d2c9468dca3701edbde171e52d863bcda3a9ace824ebd7b88052894b993ad0fef1bed06fbdc9af3426cf42ef53f3b583dec423d3548d8c7
+    "@angular/core": 22.3.3
+  checksum: 10c0/1640f5330e72d19db2d086f5a6d0807cdf0a06b8be360df68798acc309fb7d5e25cda2f9842e6a3e0589392eb2935edbb998ddbee1605b8608e4c0fc81c0f426
   languageName: node
   linkType: hard
 
@@ -13057,7 +13057,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "kubernetes-dashboard@workspace:."
   dependencies:
-    "@angular/animations": "npm:22.3.2"
+    "@angular/animations": "npm:22.3.3"
     "@angular/build": "npm:22.2.7"
     "@angular/cdk": "npm:22.3.3"
     "@angular/cli": "npm:22.3.0"
