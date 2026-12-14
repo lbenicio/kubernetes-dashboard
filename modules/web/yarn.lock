@@ -497,17 +497,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/platform-browser-dynamic@npm:22.3.2":
-  version: 22.3.2
-  resolution: "@angular/platform-browser-dynamic@npm:22.3.2"
+"@angular/platform-browser-dynamic@npm:22.3.3":
+  version: 22.3.3
+  resolution: "@angular/platform-browser-dynamic@npm:22.3.3"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/common": 22.3.2
-    "@angular/compiler": 22.3.2
-    "@angular/core": 22.3.2
-    "@angular/platform-browser": 22.3.2
-  checksum: 10c0/e53660ba1ccac97fa38b7ef35bb5a1019688b6ffdee3b1c547877172aa195d1768d70116d30a4a6224b2c02ae7e1f83bc609d031522a089bf57e9cb72eabcb8b
+    "@angular/common": 22.3.3
+    "@angular/compiler": 22.3.3
+    "@angular/core": 22.3.3
+    "@angular/platform-browser": 22.3.3
+  checksum: 10c0/dbd339f5b9f7ae0157d79b12d2ad3cda42082bcee0345984d543b1851ed676a6b00647a11408f2fa00ff4de59ae08d6341c14fef14bad717ec2159534d4d20d2
   languageName: node
   linkType: hard
 
@@ -13070,7 +13070,7 @@ __metadata:
     "@angular/localize": "npm:22.3.2"
     "@angular/material": "npm:22.3.2"
     "@angular/platform-browser": "npm:22.3.2"
-    "@angular/platform-browser-dynamic": "npm:22.3.2"
+    "@angular/platform-browser-dynamic": "npm:22.3.3"
     "@angular/router": "npm:22.3.2"
     "@babel/core": "npm:8.1.5"
     "@babel/preset-env": "npm:8.1.5"
