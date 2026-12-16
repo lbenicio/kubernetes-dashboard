@@ -128,7 +128,7 @@
     "minimist": "1.2.8",
     "ng-extract-i18n-merge": "3.5.0",
     "node-gyp": "13.1.0",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "prettier": "3.10.2",
     "run-node": "3.0.0",
     "sass": "1.109.0",
