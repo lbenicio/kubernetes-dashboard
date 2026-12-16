@@ -12839,10 +12839,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-base64@npm:3.9.8":
-  version: 3.9.8
-  resolution: "js-base64@npm:3.9.8"
-  checksum: 10c0/5b7d2289cafd062efc6d87b7f274264b42af209d75c28f315f00c3ac01fcd921c676d4c5331fd442e11fb9044b73c94b5686bde003f26e5598ae5138a817ca92
+"js-base64@npm:3.9.10":
+  version: 3.9.10
+  resolution: "js-base64@npm:3.9.10"
+  checksum: 10c0/7a8aa453e715f86dfa33ce6f4643010a4c48dfb8aaa9c71cc79170efc364c07e528d252183c2be4ac2f6bc9f990a26c7c19b11e66b5b54dac5d687d9e0dda329
   languageName: node
   linkType: hard
 
@@ -13205,7 +13205,7 @@ __metadata:
     jest: "npm:30.5.2"
     jest-environment-jsdom: "npm:30.5.2"
     jest-preset-angular: "npm:17.0.3"
-    js-base64: "npm:3.9.8"
+    js-base64: "npm:3.9.10"
     js-yaml: "npm:5.6.0"
     jsdom: "npm:31.0.1"
     jwt-decode: "npm:4.0.0"
