@@ -82,7 +82,7 @@
     "@angular/build": "22.2.7",
     "@angular/cli": "22.3.1",
     "@angular/compiler-cli": "22.2.6",
-    "@angular/language-service": "22.3.2",
+    "@angular/language-service": "22.3.3",
     "@babel/core": "8.1.7",
     "@babel/preset-env": "8.1.5",
     "@eslint/compat": "2.1.1",
