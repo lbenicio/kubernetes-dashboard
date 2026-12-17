@@ -3,7 +3,7 @@ module k8s.io/dashboard/tools
 go 1.27.3
 
 require (
-	github.com/air-verse/air v1.67.5
+	github.com/air-verse/air v1.67.6
 	github.com/apache/skywalking-eyes v0.9.0
 	github.com/golangci/golangci-lint/v2 v2.16.0
 	k8s.io/code-generator v0.37.4
