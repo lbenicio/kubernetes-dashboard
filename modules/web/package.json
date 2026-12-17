@@ -139,7 +139,7 @@
     "stylelint-order": "9.0.0",
     "stylelint-prettier": "5.1.0",
     "tar": "8.1.8",
-    "through2": "5.0.13",
+    "through2": "5.0.14",
     "ts-jest": "29.4.15",
     "ts-node": "10.9.2",
     "typescript": "6.0.3",
