@@ -13076,7 +13076,7 @@ __metadata:
     ng-extract-i18n-merge: "npm:3.5.0"
     ngx-cookie-service: "npm:22.2.2"
     ngx-pipes: "npm:3.2.2"
-    node-gyp: "npm:13.1.0"
+    node-gyp: "npm:13.2.0"
     normalize.css: "npm:8.0.1"
     postcss: "npm:8.5.35"
     prettier: "npm:3.10.3"
@@ -14066,7 +14066,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-gyp@npm:13.1.0, node-gyp@npm:latest":
+"node-gyp@npm:13.2.0":
+  version: 13.2.0
+  resolution: "node-gyp@npm:13.2.0"
+  dependencies:
+    env-paths: "npm:^2.2.0"
+    exponential-backoff: "npm:^3.1.1"
+    graceful-fs: "npm:^4.2.6"
+    nopt: "npm:^10.0.0"
+    proc-log: "npm:^7.0.0"
+    semver: "npm:^7.3.5"
+    tar: "npm:^8.0.2"
+    tinyglobby: "npm:^0.2.12"
+    undici: "npm:^8.4.1"
+    which: "npm:^7.0.0"
+  bin:
+    node-gyp: bin/node-gyp.js
+  checksum: 10c0/b5fdf5faab02d40a058ebbcf42e50bb11f51a82353ac23d13c4ad80d188f003988d05887816043c2b1d269d67ab78c2ce772cd716a20bf64eebc04e9bb51176d
+  languageName: node
+  linkType: hard
+
+"node-gyp@npm:latest":
   version: 13.1.0
   resolution: "node-gyp@npm:13.1.0"
   dependencies:
@@ -16511,7 +16531,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.1.8":
+"tar@npm:8.1.8, tar@npm:^8.0.2":
   version: 8.1.8
   resolution: "tar@npm:8.1.8"
   checksum: 10c0/e32426b6256d49d1247b6c0c9b641252d475281a4cbde9e9addba5049c18336747b7bbf2a30a17672f7247557584f8ba2599b14463aa9eaaab402930a1a038d5

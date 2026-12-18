@@ -127,7 +127,7 @@
     "minimatch": "11.0.13",
     "minimist": "1.2.8",
     "ng-extract-i18n-merge": "3.5.0",
-    "node-gyp": "13.1.0",
+    "node-gyp": "13.2.0",
     "postcss": "8.5.35",
     "prettier": "3.10.3",
     "run-node": "3.0.0",
