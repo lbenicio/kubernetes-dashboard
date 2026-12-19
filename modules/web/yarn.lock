@@ -7606,6 +7606,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@typescript-eslint/utils@npm:8.76.0":
+  version: 8.76.0
+  resolution: "@typescript-eslint/utils@npm:8.76.0"
+  dependencies:
+    "@eslint-community/eslint-utils": "npm:^4.9.1"
+    "@typescript-eslint/scope-manager": "npm:8.76.0"
+    "@typescript-eslint/types": "npm:8.76.0"
+    "@typescript-eslint/typescript-estree": "npm:8.76.0"
+  peerDependencies:
+    eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+    typescript: ">=4.8.4 <6.1.0"
+  checksum: 10c0/f542b8c7a39c1c5052324d3e13e5b32833069e0187ca916ff94d450245d69a889c48c1bcae83544abfd0e3e1ec451bc8813e24255409525cf5d88112a5f25ba5
+  languageName: node
+  linkType: hard
+
 "@typescript-eslint/utils@npm:^8.0.0, @typescript-eslint/utils@npm:^8.58.0":
   version: 8.72.1
   resolution: "@typescript-eslint/utils@npm:8.72.1"
@@ -13167,7 +13182,7 @@ __metadata:
     "@types/lodash-es": "npm:4.17.12"
     "@types/node": "npm:26.6.12"
     "@typescript-eslint/parser": "npm:8.76.0"
-    "@typescript-eslint/utils": "npm:8.75.0"
+    "@typescript-eslint/utils": "npm:8.76.0"
     "@xterm/addon-fit": "npm:0.11.0"
     "@xterm/xterm": "npm:6.0.0"
     ace-builds: "npm:1.45.2"
