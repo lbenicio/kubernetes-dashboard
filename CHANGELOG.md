@@ -4,10 +4,23 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [8.0.1] - 2026-12-19
+
+### Added
+
+- Added Dependabot auto-merge after successful CI and CODEOWNERS coverage for dependency updates.
+- Published multi-architecture API, Auth, Web, and Metrics Scraper images with `8.0.1` and `latest` tags to GHCR and Docker Hub.
+
 ### Changed
 
-- Updated the development container's `kubectl` to Kubernetes v1.37.2. The local Kind test cluster remains on the latest node image published by Kind v0.33.0 (Kubernetes v1.37.0).
-- Configured local development and production services to accept IPv4 and IPv6 loopback traffic so `localhost` works with either address family.
+- Updated Kubernetes Go modules and tooling to v0.38.0 and refreshed Go dependencies.
+- Updated the web stack to Angular v22.3.4 and Yarn v4.19.0, alongside refreshed frontend dependencies and tooling.
+- Refreshed CI and container-release actions, and enabled versioned API and Web component tags in their release workflows.
+
+### Fixed
+
+- Enabled resource-cache partitioning for API requests in anonymous-admin mode.
+- Rewrote localized lazy-loaded JavaScript chunk imports so production locale builds resolve their chunks correctly.
 
 ## [8.0.0] - 2026-11-08
 
@@ -26,6 +39,8 @@ All notable changes to this project are documented in this file. The format foll
 - Updated image release workflows to accept numeric semantic-version tags and install each pinned Go tool with an isolated dependency graph.
 - Enabled BuildKit for local Compose builds and excluded generated web bundles from Docker build contexts.
 - Moved the development guide under `docs/development` and refreshed license and repository metadata.
+- Updated the development container's `kubectl` to Kubernetes v1.37.2; the local Kind test cluster uses the v0.33.0 node image (Kubernetes v1.37.0).
+- Configured local development and production services to accept IPv4 and IPv6 loopback traffic so `localhost` works with either address family.
 
 ### Fixed
 
