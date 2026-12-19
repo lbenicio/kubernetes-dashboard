@@ -163,15 +163,16 @@
   "resolutions": {
     "@graphql-tools/utils": "npm:12.1.0",
     "deepmerge@^4.3.1": "patch:deepmerge@npm%3A4.3.1#./.yarn/patches/deepmerge-npm-4.3.1-4f751a0844.patch",
+    "glob@^10.4.1": "npm:14.0.6",
     "glob@^13.0.3": "npm:14.0.6",
     "glob@^13.0.6": "npm:14.0.6",
     "graphql-scalars@^1.25.0": "npm:2.0.1",
     "jsdom@^26.1.0": "npm:31.0.0",
-    "minimatch@^10.2.2": "npm:11.0.9",
-    "minimatch@^10.2.4": "npm:11.0.9",
-    "minimatch@^10.2.6": "npm:11.0.9",
-    "minimatch@^11.0.5": "npm:11.0.9",
-    "minimatch@^9.0.4": "npm:11.0.9",
+    "minimatch@^10.2.2": "npm:11.0.18",
+    "minimatch@^10.2.4": "npm:11.0.18",
+    "minimatch@^10.2.6": "npm:11.0.18",
+    "minimatch@^11.0.5": "npm:11.0.18",
+    "minimatch@^9.0.4": "npm:11.0.18",
     "tar@^7.5.7": "npm:8.0.4"
   },
   "overrides": {
