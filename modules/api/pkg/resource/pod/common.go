@@ -147,7 +147,7 @@ func containerStatusReason(status v1.ContainerStatus, reason string) (string, bo
 func podDeletionStatus(pod v1.Pod, phase v1.PodPhase, reason string) string {
 	switch {
 	case pod.DeletionTimestamp != nil && pod.Status.Reason == types.NodeUnreachablePodReason:
-		return string(v1.PodUnknown)
+		return "Unknown"
 	case pod.DeletionTimestamp != nil && !IsPodPhaseTerminal(phase):
 		return "Terminating"
 	default:
@@ -297,7 +297,7 @@ func getStatus(list *v1.PodList, events []v1.Event) common.ResourceStatus {
 func addResourceList(list, new v1.ResourceList) {
 	for name, quantity := range new {
 		if value, ok := list[name]; !ok {
-			list[name] = quantity.DeepCopy()
+			list[name] = quantity
 		} else {
 			value.Add(quantity)
 			list[name] = value
@@ -310,11 +310,11 @@ func addResourceList(list, new v1.ResourceList) {
 func maxResourceList(list, new v1.ResourceList) {
 	for name, quantity := range new {
 		if value, ok := list[name]; !ok {
-			list[name] = quantity.DeepCopy()
+			list[name] = quantity
 			continue
 		} else {
 			if quantity.Cmp(value) > 0 {
-				list[name] = quantity.DeepCopy()
+				list[name] = quantity
 			}
 		}
 	}

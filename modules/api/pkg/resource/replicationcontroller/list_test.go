@@ -153,7 +153,7 @@ func TestToReplicationControllerList(t *testing.T) {
 						OwnerReferences: firstAppOwnerRef,
 					},
 					Status: v1.PodStatus{
-						Phase: v1.PodUnknown,
+						Phase: "Unknown",
 					},
 				},
 			},

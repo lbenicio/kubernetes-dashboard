@@ -326,7 +326,7 @@ func TestToDaemonSetList(t *testing.T) {
 				{
 					ObjectMeta: validPodMeta,
 					Status: v1.PodStatus{
-						Phase: v1.PodUnknown,
+						Phase: "Unknown",
 					},
 				},
 			},

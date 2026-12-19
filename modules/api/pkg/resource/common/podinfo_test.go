@@ -68,7 +68,7 @@ func TestGetPodInfoCountsEachRecognizedPhase(t *testing.T) {
 		{Status: api.PodStatus{Phase: api.PodPending}},
 		{Status: api.PodStatus{Phase: api.PodFailed}},
 		{Status: api.PodStatus{Phase: api.PodSucceeded}},
-		{Status: api.PodStatus{Phase: api.PodUnknown}},
+		{Status: api.PodStatus{Phase: "Unknown"}},
 		{Status: api.PodStatus{}},
 	})
 	if info.Current != 5 || info.Desired != nil || info.Running != 1 || info.Pending != 1 || info.Failed != 1 || info.Succeeded != 1 {

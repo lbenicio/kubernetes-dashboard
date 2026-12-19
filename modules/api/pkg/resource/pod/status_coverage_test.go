@@ -144,7 +144,7 @@ func TestGetPodStatusLifecycleBranches(t *testing.T) {
 			pod: corev1.Pod{ObjectMeta: metav1.ObjectMeta{DeletionTimestamp: &now}, Status: corev1.PodStatus{
 				Phase: corev1.PodRunning, Reason: types.NodeUnreachablePodReason,
 			}},
-			want: string(corev1.PodUnknown),
+			want: "Unknown",
 		},
 		{
 			name: "non-terminal pod being deleted",

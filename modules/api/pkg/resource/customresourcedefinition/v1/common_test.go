@@ -28,7 +28,7 @@ import (
 	"time"
 
 	corev1 "k8s.io/api/core/v1"
-	apiextensions "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
+	apiextensionsv1 "k8s.io/apiextensions-api/pkg/apis/apiextensions/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 
@@ -39,7 +39,7 @@ import (
 
 func TestCustomResourceDefinitionCellPropertiesAndConversions(t *testing.T) {
 	timestamp := metav1.NewTime(time.Date(2026, 11, 7, 12, 0, 0, 0, time.UTC))
-	crds := []apiextensions.CustomResourceDefinition{{ObjectMeta: metav1.ObjectMeta{Name: "widgets.example.test", CreationTimestamp: timestamp}}}
+	crds := []apiextensionsv1.CustomResourceDefinition{{ObjectMeta: metav1.ObjectMeta{Name: "widgets.example.test", CreationTimestamp: timestamp}}}
 	cells := toCells(crds)
 	if got := cells[0].(CustomResourceDefinitionCell).GetProperty(dataselect.NameProperty); got != dataselect.StdComparableString("widgets.example.test") {
 		t.Errorf("name property = %v", got)
@@ -79,24 +79,24 @@ func TestCustomResourceObjectCellPropertiesAndConversions(t *testing.T) {
 
 func TestCRDVersionAndConditionsHelpers(t *testing.T) {
 	transition := metav1.NewTime(time.Date(2026, 11, 7, 12, 0, 0, 0, time.UTC))
-	crd := &apiextensions.CustomResourceDefinition{
+	crd := &apiextensionsv1.CustomResourceDefinition{
 		ObjectMeta: metav1.ObjectMeta{Name: "widgets.example.test"},
-		Spec: apiextensions.CustomResourceDefinitionSpec{
+		Spec: apiextensionsv1.CustomResourceDefinitionSpec{
 			Group: "example.test",
-			Versions: []apiextensions.CustomResourceDefinitionVersion{
+			Versions: []apiextensionsv1.CustomResourceDefinitionVersion{
 				{Name: "v1", Served: true},
 				{Name: "v1beta1", Served: false},
 			},
 		},
-		Status: apiextensions.CustomResourceDefinitionStatus{Conditions: []apiextensions.CustomResourceDefinitionCondition{{
-			Type: apiextensions.Established, Status: apiextensions.ConditionTrue,
+		Status: apiextensionsv1.CustomResourceDefinitionStatus{Conditions: []apiextensionsv1.CustomResourceDefinitionCondition{{
+			Type: apiextensionsv1.Established, Status: apiextensionsv1.ConditionTrue,
 			LastTransitionTime: transition, Reason: "Accepted", Message: "ready",
 		}}},
 	}
 	if got := getCustomResourceDefinitionGroupVersion(crd); got != (schema.GroupVersion{Group: "example.test", Version: "v1"}) {
 		t.Errorf("group version = %v", got)
 	}
-	if got := getCRDConditions(crd); len(got) != 1 || got[0].Type != string(apiextensions.Established) || got[0].Status != corev1.ConditionTrue || got[0].Reason != "Accepted" || got[0].Message != "ready" {
+	if got := getCRDConditions(crd); len(got) != 1 || got[0].Type != string(apiextensionsv1.Established) || got[0].Status != corev1.ConditionTrue || got[0].Reason != "Accepted" || got[0].Message != "ready" {
 		t.Errorf("conditions = %#v", got)
 	}
 	if !isServed(*crd) {
@@ -106,7 +106,7 @@ func TestCRDVersionAndConditionsHelpers(t *testing.T) {
 	if len(filtered.Spec.Versions) != 1 || filtered.Spec.Versions[0].Name != "v1" {
 		t.Errorf("served versions = %#v; want only v1", filtered.Spec.Versions)
 	}
-	if isServed(apiextensions.CustomResourceDefinition{Spec: apiextensions.CustomResourceDefinitionSpec{Versions: []apiextensions.CustomResourceDefinitionVersion{{Name: "v1", Served: false}}}}) {
+	if isServed(apiextensionsv1.CustomResourceDefinition{Spec: apiextensionsv1.CustomResourceDefinitionSpec{Versions: []apiextensionsv1.CustomResourceDefinitionVersion{{Name: "v1", Served: false}}}}) {
 		t.Error("isServed() = true when every version is unserved")
 	}
 }

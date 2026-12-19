@@ -176,7 +176,7 @@ func getNodeAllocatedResources(node v1.Node, podList *v1.PodList) (NodeAllocated
 		}
 		for podReqName, podReqValue := range podReqs {
 			if value, ok := reqs[podReqName]; !ok {
-				reqs[podReqName] = podReqValue.DeepCopy()
+				reqs[podReqName] = podReqValue
 			} else {
 				value.Add(podReqValue)
 				reqs[podReqName] = value
@@ -184,7 +184,7 @@ func getNodeAllocatedResources(node v1.Node, podList *v1.PodList) (NodeAllocated
 		}
 		for podLimitName, podLimitValue := range podLimits {
 			if value, ok := limits[podLimitName]; !ok {
-				limits[podLimitName] = podLimitValue.DeepCopy()
+				limits[podLimitName] = podLimitValue
 			} else {
 				value.Add(podLimitValue)
 				limits[podLimitName] = value

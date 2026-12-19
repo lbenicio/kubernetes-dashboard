@@ -17,8 +17,8 @@ package extensions
 import (
 	"context"
 
-	extensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
-	v1 "k8s.io/apiextensions-apiserver/pkg/client/clientset/clientset/typed/apiextensions/v1"
+	extensionsv1 "k8s.io/apiextensions-api/pkg/apis/apiextensions/v1"
+	v1 "k8s.io/apiextensions-api/pkg/client/clientset/clientset/typed/apiextensions/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	authorizationv1 "k8s.io/client-go/kubernetes/typed/authorization/v1"
 

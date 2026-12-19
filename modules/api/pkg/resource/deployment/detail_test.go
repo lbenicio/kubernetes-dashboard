@@ -92,7 +92,7 @@ func TestGetDeploymentDetail(t *testing.T) {
 		},
 	}
 
-	maxSurge := intstr.FromInt(1)
+	maxSurge := intstr.FromInt32(1)
 	maxUnavailable := intstr.FromString("25%")
 
 	cases := []struct {
