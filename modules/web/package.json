@@ -87,7 +87,7 @@
     "@babel/preset-env": "8.1.5",
     "@eslint/compat": "2.1.1",
     "@eslint/js": "10.0.1",
-    "@graphql-mesh/cli": "0.104.4",
+    "@graphql-mesh/cli": "0.104.5",
     "@graphql-mesh/openapi": "0.113.1",
     "@graphql-mesh/runtime": "0.110.1",
     "@graphql-mesh/transform-replace-field": "0.109.1",
