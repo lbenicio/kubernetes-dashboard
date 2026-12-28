@@ -11624,7 +11624,7 @@ __metadata:
     minimatch: "npm:11.0.23"
     minimist: "npm:1.2.8"
     ng-extract-i18n-merge: "npm:3.5.0"
-    ngx-cookie-service: "npm:22.2.2"
+    ngx-cookie-service: "npm:22.2.3"
     ngx-pipes: "npm:3.2.2"
     node-gyp: "npm:13.2.0"
     normalize.css: "npm:8.0.1"
@@ -12439,13 +12439,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ngx-cookie-service@npm:22.2.2":
-  version: 22.2.2
-  resolution: "ngx-cookie-service@npm:22.2.2"
+"ngx-cookie-service@npm:22.2.3":
+  version: 22.2.3
+  resolution: "ngx-cookie-service@npm:22.2.3"
   peerDependencies:
     "@angular/common": ^22.0.0
     "@angular/core": ^22.0.0
-  checksum: 10c0/f869d361d5c586cc9b8964f326e4f36d1fdddba9d452a545ded4cbd32a2c080c612c7f7d93064577be3d4c7d1d17b02cee3f8461221c9de16a1d3d90e1db4955
+  checksum: 10c0/07634ffaab2c946146e94f0bc61d22e161998395d638ace77b908254f0898045d59fc76b5f117dcfd32a766307db8e4597cbe707eab0821eaa032a6ec5c49f76
   languageName: node
   linkType: hard
 
