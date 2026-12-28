@@ -262,9 +262,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/cdk@npm:22.3.4":
-  version: 22.3.4
-  resolution: "@angular/cdk@npm:22.3.4"
+"@angular/cdk@npm:22.3.5":
+  version: 22.3.5
+  resolution: "@angular/cdk@npm:22.3.5"
   dependencies:
     parse5: "npm:^8.0.0"
     tslib: "npm:^2.3.0"
@@ -274,7 +274,7 @@ __metadata:
     "@angular/forms": ^22.0.0 || ^23.0.0
     "@angular/platform-browser": ^22.0.0 || ^23.0.0
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10c0/59ec7aae3cb9ee3bacac28873d4bbc7ba421704954db8be17069fdf8f96f54d30fd3744554eabaabd60e443fbae0a3830126ae8c5a825612622fa5db2ebbacd3
+  checksum: 10c0/858aa4d7fa6bb5914bec489375ae5efd087a6864bc293e561d3e2601e60af8a585a3f621471999f2fd0bb34a17046295dab4467f239d65b021dca43d7a3c1dae
   languageName: node
   linkType: hard
 
@@ -11479,7 +11479,7 @@ __metadata:
   dependencies:
     "@angular/animations": "npm:22.3.4"
     "@angular/build": "npm:22.3.2"
-    "@angular/cdk": "npm:22.3.4"
+    "@angular/cdk": "npm:22.3.5"
     "@angular/cli": "npm:22.3.2"
     "@angular/common": "npm:22.3.4"
     "@angular/compiler": "npm:22.3.4"
