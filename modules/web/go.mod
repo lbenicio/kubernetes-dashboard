@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	dario.cat/mergo v1.1.0
 	github.com/gin-gonic/contrib v0.0.0-20260101091603-d12f07a9136b
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/samber/lo v1.53.0
 	github.com/spf13/pflag v1.1.0
 	golang.org/x/text v0.45.0
