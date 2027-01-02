@@ -11893,7 +11893,7 @@ __metadata:
     lint-staged: "npm:17.7.1"
     lodash-es: "npm:4.18.1"
     material-design-icons: "npm:3.0.1"
-    minimatch: "npm:11.0.30"
+    minimatch: "npm:11.0.31"
     minimist: "npm:1.2.8"
     ng-extract-i18n-merge: "npm:3.5.0"
     ngx-cookie-service: "npm:22.2.2"
@@ -11914,7 +11914,7 @@ __metadata:
     stylelint-config-standard-scss: "npm:18.0.0"
     stylelint-order: "npm:9.0.0"
     stylelint-prettier: "npm:5.1.0"
-    tar: "npm:8.2.2"
+    tar: "npm:8.2.3"
     through2: "npm:5.0.14"
     ts-jest: "npm:29.4.16"
     ts-node: "npm:10.9.2"
@@ -12520,13 +12520,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.30":
-  version: 11.0.30
-  resolution: "minimatch@npm:11.0.30"
+"minimatch@npm:11.0.31":
+  version: 11.0.31
+  resolution: "minimatch@npm:11.0.31"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.14"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/c4618190164a5f9c1286ce41ac41eaf0ba109a4e870d7ffe79f0e3dbb95c3cdb12edd2ce766bd105422c6436b82a3286328d90c05a2d594770be1baf56b5045c
+  checksum: 10c0/9117250396cee1f71bb6e191f76193fe0ed802e955913ca6dfe0f4dc7b0858a340f729abb34ca235043edb805e59126a120830d60d3cbbd5a9dfa7ed34dc4a34
   languageName: node
   linkType: hard
 
@@ -14903,10 +14903,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.2.2":
-  version: 8.2.2
-  resolution: "tar@npm:8.2.2"
-  checksum: 10c0/9a1e16ef4807cdb84dba9629dd55a23fa96fb1031cc2f6a51df464b58fe70a330c5d7cf9dd52fdd64948a2c996ca1dd7f4373247906637462b1e70f6572a29ba
+"tar@npm:8.2.3":
+  version: 8.2.3
+  resolution: "tar@npm:8.2.3"
+  checksum: 10c0/a77d440c82e2bca987b5213d13d93cf631f8b907fc96acdc304d8ff0edb195ab37f042c891bd45f7fe9ce82c692c8ee04f2c7bdb9f370d47e70fbe827a3cc2aa
   languageName: node
   linkType: hard
 
@@ -16018,8 +16018,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^7.2.0":
-  version: 7.5.13
-  resolution: "ws@npm:7.5.13"
+  version: 7.5.16
+  resolution: "ws@npm:7.5.16"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ^5.0.2
@@ -16028,7 +16028,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/e223726bbda5768ed58ec9252d04eda7018ef380ea122bb94e595a4d7a02b5baeb423933936576fddb8fa51b642375f7ae814bf0f6f5d9a3ce290566578a8c5a
+  checksum: 10c0/936bdd04ea814bbcb45566fc97c344dce3bbad66c95737090b859a1880aafe2461e2372c03bd707dc6fe7cba74874c65b600778bc230e29f2217b04241cd7e5e
   languageName: node
   linkType: hard
 
